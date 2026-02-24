@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>מים קדושים, פצעים שקטים</title>
+    <meta
+      name="description"
+      content="ניתוח מעורב-שיטות של חוויות מקווה וטהרה משפחתית בקרב ניצולות תקיפה מינית"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-1" aria-hidden="true"></div>
+    <div class="bg-orb orb-2" aria-hidden="true"></div>
+
+    <header class="top-bar">
+      <div class="container top-bar-inner">
+        <div>
+          <p class="eyebrow">מחקר רב־תחומי · בריאות נפש · הלכה וקהילה</p>
+          <h1>מים קדושים, פצעים שקטים</h1>
+          <p class="lead">ניתוח מעורב-שיטות של חוויות מקווה וטהרה משפחתית בקרב ניצולות תקיפה מינית</p>
+          <div class="hero-actions" aria-label="פעולות">
+            <a class="btn filled" href="#full-text">קראו את המחקר המלא</a>
+            <a class="btn tonal" href="#contact">צרו קשר עם הצוות</a>
+          </div>
+        </div>
+
+        <aside class="hero-media" aria-label="תמונות נושא">
+          <figure class="media-card large">
+            <img src="assets/water-temple.svg" alt="אילוסטרציה של מים ותנועה מעגלית מרגיעה" loading="eager" />
+          </figure>
+          <figure class="media-card small">
+            <img src="assets/ripple-hands.svg" alt="אילוסטרציה מופשטת של ידיים וגלי מים" loading="lazy" />
+          </figure>
+        </aside>
+      </div>
+    </header>
+
+    <main class="container stack-xl">
+      <section class="stats-grid" id="stats"></section>
+
+      <section class="insight-grid">
+        <article class="section-panel chart-panel" aria-labelledby="chart1-title">
+          <h2 id="chart1-title">התפלגות נושאים תיאורטיים (%)</h2>
+          <div id="chart1" class="chart" role="img" aria-label="גרף עמודות של אחוז נושאים"></div>
+        </article>
+
+        <article class="section-panel chart-panel" aria-labelledby="chart2-title">
+          <h2 id="chart2-title">מתאמים בין נושאים ומצוקה (r)</h2>
+          <div id="chart2" class="chart" role="img" aria-label="גרף עמודות מתאם"></div>
+        </article>
+      </section>
+
+      <section id="full-text" class="stack-md" aria-labelledby="full-text-title">
+        <h2 id="full-text-title">תוכן מלא</h2>
+        <div id="content" class="content-grid"></div>
+      </section>
+
+      <footer id="contact" class="contact">
+        <h2>לפרטים נוספים צרו קשר</h2>
+        <p>הורידו את הצעת המחקר המלאה</p>
+      </footer>
+    </main>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

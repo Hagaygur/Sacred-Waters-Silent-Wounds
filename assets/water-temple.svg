@@ -1,0 +1,20 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF5FF"/>
+      <stop offset="1" stop-color="#D7E8FF"/>
+    </linearGradient>
+    <linearGradient id="water" x1="600" y1="300" x2="600" y2="860" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#87B4F3"/>
+      <stop offset="1" stop-color="#2E6DC5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <ellipse cx="600" cy="540" rx="470" ry="230" fill="#F8FBFF"/>
+  <rect x="180" y="180" width="840" height="520" rx="46" fill="#FDFEFF" stroke="#BDD6F7" stroke-width="10"/>
+  <rect x="280" y="280" width="640" height="340" rx="30" fill="url(#water)" opacity="0.92"/>
+  <path d="M320 390C390 360 510 355 600 390C690 425 810 420 880 390" stroke="#D7E8FF" stroke-width="16" stroke-linecap="round"/>
+  <path d="M320 470C390 440 510 435 600 470C690 505 810 500 880 470" stroke="#D7E8FF" stroke-width="16" stroke-linecap="round"/>
+  <path d="M320 550C390 520 510 515 600 550C690 585 810 580 880 550" stroke="#D7E8FF" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="600" cy="150" r="52" fill="#FFFFFF" stroke="#C8DBF9" stroke-width="8"/>
+</svg>

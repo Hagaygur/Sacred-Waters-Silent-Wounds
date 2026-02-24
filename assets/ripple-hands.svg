@@ -1,0 +1,18 @@
+<svg width="1000" height="700" viewBox="0 0 1000 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1000" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E7F1FF"/>
+      <stop offset="1" stop-color="#CFE3FF"/>
+    </linearGradient>
+    <radialGradient id="rip" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(500 320) rotate(90) scale(220 300)">
+      <stop stop-color="#8CB9F5" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#3A79CC" stop-opacity="0.1"/>
+    </radialGradient>
+  </defs>
+  <rect width="1000" height="700" rx="34" fill="url(#bg2)"/>
+  <ellipse cx="500" cy="320" rx="320" ry="190" fill="url(#rip)"/>
+  <ellipse cx="500" cy="320" rx="260" ry="145" stroke="#F4F9FF" stroke-width="12"/>
+  <ellipse cx="500" cy="320" rx="190" ry="100" stroke="#F4F9FF" stroke-width="10"/>
+  <path d="M190 570C260 520 300 480 350 430C370 410 400 410 415 430C432 452 424 488 396 510L330 560" stroke="#336FBC" stroke-width="24" stroke-linecap="round"/>
+  <path d="M810 570C740 520 700 480 650 430C630 410 600 410 585 430C568 452 576 488 604 510L670 560" stroke="#336FBC" stroke-width="24" stroke-linecap="round"/>
+</svg>
